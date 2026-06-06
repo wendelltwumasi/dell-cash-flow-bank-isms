@@ -30,3 +30,13 @@ As part of the pre-audit preparation for an upcoming ISMS certification, this fr
 
 \*Disclaimer: This is a simulated GRC portfolio project designed to demonstrate compliance architecture and technical control alignment.\*
 
+\## 📂 Repository Navigation
+
+\* \[Core Control Mapping Matrix](docs/control\_mapping.md)
+
+\* \[Risk \& Vulnerability Assessment (RVA)](docs/risk\_assessment.md)
+
+\* \[ISMS Audit Readiness Guide](docs/auditor\_guide.md)
+
+\* \[Corporate Policies Folder](policies/)
+
